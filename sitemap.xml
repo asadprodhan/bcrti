@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://bcrti.org/</loc>
-    </url>
-    <url>
-        <loc>https://bcrti.org/fob/</loc>
-    </url>
-    <url>
-        <loc>https://bcrti.org/refund-policy/</loc>
-    </url>
+  <url><loc>https://bcrti.org/</loc></url>
+  <url><loc>https://bcrti.org/fob/</loc></url>
+  <url><loc>https://bcrti.org/metagenomics-microbiome/</loc></url>
+  <url><loc>https://bcrti.org/refund-policy/</loc></url>
+  <url><loc>https://bcrti.org/fob/contact.html</loc></url>
+  <url><loc>https://bcrti.org/fob/schedule.html</loc></url>
+  <url><loc>https://bcrti.org/fob/modules.html</loc></url>
+  <url><loc>https://bcrti.org/fob/resources.html</loc></url>
+  <url><loc>https://bcrti.org/metagenomics-microbiome/contact.html</loc></url>
+  <url><loc>https://bcrti.org/metagenomics-microbiome/schedule.html</loc></url>
+  <url><loc>https://bcrti.org/metagenomics-microbiome/modules.html</loc></url>
+  <url><loc>https://bcrti.org/metagenomics-microbiome/resources.html</loc></url>
 </urlset>
