@@ -69,131 +69,83 @@
 </header>
 
 <main class="section">
-
   <div class="container">
-
     <h1>Weekly Modules</h1>
-
-    <p class="lead">
-      The six-week structure moves participants from sequencing concepts and data
-      organisation to computational environments, quality control, reproducible
-      workflow planning and a research-focused capstone project.
-    </p>
-
+    <p class="lead">The six BILS learning questions form a progressive pathway from understanding sequencing data to independently performing and documenting a reproducible quality-control analysis.</p>
+    <p><a href="index.html#learning-journey">View the visual learning journey</a> · <a href="https://learn.bcrti.org/">Access the BILS learning space</a></p>
     <section class="modules-section">
-
-      <h2>Six-Week Learning Journey</h2>
-
-      <p class="section-intro">
-        The modules progressively build the essential data literacy and computational
-        confidence required to navigate sequencing projects and communicate effectively
-        with collaborators and bioinformaticians.
-      </p>
-
+      <h2>Six-week learning journey</h2>
       <div class="grid two">
-
-        <div class="card module-card">
-          <span class="badge">Week 1 · Theory</span>
-          <h3>Sequencing Data Foundations</h3>
-          <p>
-            This module introduces the core concepts needed to understand modern DNA
-            and RNA sequencing data.
-          </p>
-          <p><strong>By the end of this module participants will be able to:</strong></p>
+        <article id="week-1" class="card module-card">
+          <span class="badge">Week 1 · Foundations</span>
+          <h3>What is sequencing data?</h3>
+          <p>Understand what a sequencing instrument produces and what data are needed for a research question.</p>
           <ul>
-            <li>Differentiate Illumina, Nanopore and PacBio sequencing platforms</li>
-            <li>Understand FASTQ files, reads and metadata</li>
-            <li>Interpret the overall sequencing workflow</li>
-            <li>Recognise common downstream bioinformatics pathways</li>
+            <li>Compare short- and long-read sequencing technologies.</li>
+            <li>Understand reads, FASTQ structure and sequencing metadata.</li>
+            <li>Recognise paired-end reads and the relationship between data type and research question.</li>
+            <li>Identify where sequencing-read assessment fits in an analysis.</li>
           </ul>
-        </div>
-
-        <div class="card module-card">
-          <span class="badge">Week 2 · Workshop</span>
-          <h3>Linux &amp; Bioinformatics Computing Environments</h3>
-          <p>
-            Participants begin working with the command line and learn how sequencing
-            data are organised in practical computing environments.
-          </p>
-          <p><strong>By the end of this module participants will be able to:</strong></p>
+        </article>
+        <article id="week-2" class="card module-card">
+          <span class="badge">Week 2 · Hands-on learning</span>
+          <h3>How do I work with my sequencing data?</h3>
+          <p>Start working with sequencing files in a Linux environment.</p>
           <ul>
-            <li>Navigate Linux directories and file systems</li>
-            <li>Work with sequencing files from the command line</li>
-            <li>Understand WSL and HPC concepts</li>
-            <li>Organise project files for reproducible analysis</li>
+            <li>Navigate Linux using a terminal and Bash.</li>
+            <li>Inspect FASTQ files, interpret filenames and use file paths.</li>
+            <li>Organise input data, scripts and results in a project directory.</li>
+            <li>Recognise when a larger computer may be needed.</li>
           </ul>
-        </div>
-
-        <div class="card module-card">
-          <span class="badge">Week 3 · Workshop</span>
-          <h3>Software, Environments &amp; Reproducibility</h3>
-          <p>
-            This module introduces software management concepts that make
-            bioinformatics analyses more reproducible and portable.
-          </p>
-          <p><strong>By the end of this module participants will be able to:</strong></p>
+        </article>
+        <article id="week-3" class="card module-card">
+          <span class="badge">Week 3 · Hands-on learning</span>
+          <h3>How do I set up and manage my bioinformatics software?</h3>
+          <p>Set up software so that analyses can be repeated and environments remain manageable.</p>
           <ul>
-            <li>Understand software dependencies and the PATH</li>
-            <li>Manage Conda environments</li>
-            <li>Understand the purpose of containers</li>
-            <li>Document computational environments reproducibly</li>
+            <li>Install and manage software using Conda environments.</li>
+            <li>Understand executable programs, PATH and software dependencies.</li>
+            <li>Recognise how containers (Docker and Apptainer) support portability.</li>
+            <li>Record software versions and environment settings.</li>
           </ul>
-        </div>
-
-        <div class="card module-card">
-          <span class="badge">Week 4 · Workshop</span>
-          <h3>Sequencing Quality Control</h3>
-          <p>
-            Participants learn how to assess sequencing quality and make informed
-            decisions before downstream analysis.
-          </p>
-          <p><strong>By the end of this module participants will be able to:</strong></p>
+        </article>
+        <article id="week-4" class="card module-card">
+          <span class="badge">Week 4 · Hands-on learning</span>
+          <h3>How do I check the quality of my sequencing data?</h3>
+          <p>Generate and interpret quality reports before changing the data.</p>
           <ul>
-            <li>Interpret FASTQ quality scores</li>
-            <li>Interpret FastQC outputs</li>
-            <li>Recognise common data-quality issues</li>
-            <li>Understand trimming and filtering decisions</li>
+            <li>Interpret Phred quality scores and FASTQ quality strings.</li>
+            <li>Recognise adapter contamination, low-quality bases and other read-quality issues.</li>
+            <li>Run FastQC on sequencing files using reproducible Bash commands or scripts.</li>
+            <li>Distinguish a FastQC warning from evidence that processing is necessary.</li>
           </ul>
-        </div>
-
-        <div class="card module-card">
-          <span class="badge">Week 5 · Workshop</span>
-          <h3>Bioinformatics Workflow Planning</h3>
-          <p>
-            Participants learn how analytical steps connect and how to translate
-            biological questions into structured analysis plans.
-          </p>
-          <p><strong>By the end of this module participants will be able to:</strong></p>
+        </article>
+        <article id="week-5" class="card module-card">
+          <span class="badge">Week 5 · Hands-on learning</span>
+          <h3>How do I run an analysis beyond my laptop?</h3>
+          <p>Transfer a familiar analysis to a larger computing environment.</p>
           <ul>
-            <li>Understand bioinformatics workflow logic</li>
-            <li>Recognise analysis pathways for different sequencing datasets</li>
-            <li>Plan inputs, outputs and checkpoints</li>
-            <li>Communicate effectively with bioinformaticians and collaborators</li>
+            <li>Choose suitable resources for an analysis: laptop, Linux desktop, research cloud or HPC.</li>
+            <li>Understand login and compute nodes and connect to a remote computer using SSH.</li>
+            <li>Adapt a FastQC Bash script to run as a SLURM job.</li>
+            <li>Use a test run and resource-use information to adjust the job requirements.</li>
           </ul>
-        </div>
-
-        <div class="card module-card">
-          <span class="badge">Week 6 · Capstone</span>
-          <h3>Research Analysis Roadmap</h3>
-          <p>
-            The final module consolidates learning through a mini capstone project
-            using a participant's own dataset or an example sequencing dataset.
-          </p>
-          <p><strong>By the end of this module participants will be able to:</strong></p>
+        </article>
+        <article id="week-6" class="card module-card journey-module-final">
+          <span class="badge">Week 6 · Independent capstone</span>
+          <h3>How do I independently perform a reproducible bioinformatics analysis?</h3>
+          <p>Bring the skills from Weeks 1–5 together in an independent sequencing-read QC capstone.</p>
           <ul>
-            <li>Organise sequencing data and metadata</li>
-            <li>Assess and interpret data quality</li>
-            <li>Select an appropriate analysis strategy</li>
-            <li>Develop a reproducible roadmap for subsequent analysis</li>
+            <li>Choose one supplied paired-end teaching sample (C01 or T01) and assess both R1 and R2 using FastQC.</li>
+            <li>Decide from the reports whether adapter removal, trimming or filtering is justified; use fastp only if needed.</li>
+            <li>Reassess processed reads with FastQC, or retain the originals unchanged if processing is not justified.</li>
+            <li>Document the actual workflow in a concise Materials and Methods paragraph, with reports and commands or web-tool details.</li>
           </ul>
-        </div>
-
+        </article>
       </div>
-
     </section>
-
+    <p><a href="index.html#capstone">Week 6 capstone submission requirements</a></p>
   </div>
-
 </main>
 
 <footer class="footer">

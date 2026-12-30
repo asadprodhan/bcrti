@@ -88,14 +88,14 @@
 
       <p>
         Participants are expected to engage with the weekly learning activities,
-        practical workshops and final research-focused capstone task.
+        practical activities and final independent sequencing-read QC capstone.
       </p>
 
       <ul>
-        <li>Attend weekly sessions</li>
+        <li>Engage with each week of learning in BILS (and scheduled sessions where applicable)</li>
         <li>Complete weekly learning and feedback activities</li>
         <li>Participate in hands-on bioinformatics exercises</li>
-        <li>Complete a final mini capstone project using a real or example sequencing dataset</li>
+        <li>Complete the independent QC capstone using one supplied paired-end teaching sample</li>
       </ul>
 
       <p>
@@ -105,18 +105,17 @@
     </div>
 
     <div class="schedule-block">
-      <h2>Week 1: Sequencing Data Foundations</h2>
+      <h2>Week 1: What is sequencing data?</h2>
       <table class="schedule-table daily-schedule-std">
         <tr>
           <td>Week 1</td>
           <td>Theory</td>
           <td>
             <ul>
-              <li>Introduction to DNA and RNA sequencing workflows</li>
-              <li>Compare Illumina, Nanopore and PacBio sequencing platforms</li>
-              <li>Understand reads, FASTQ files and sequencing metadata</li>
-              <li>Recognise how sequencing data move from laboratory generation to analysis</li>
-              <li>Identify common bioinformatics analysis pathways</li>
+              <li>Compare short- and long-read sequencing technologies.</li>
+              <li>Understand reads, FASTQ structure and sequencing metadata.</li>
+              <li>Recognise paired-end reads and the relationship between data type and research question.</li>
+              <li>Identify where sequencing-read assessment fits in an analysis.</li>
             </ul>
           </td>
         </tr>
@@ -124,18 +123,17 @@
     </div>
 
     <div class="schedule-block">
-      <h2>Week 2: Linux &amp; Bioinformatics Computing Environments</h2>
+      <h2>Week 2: How do I work with my sequencing data?</h2>
       <table class="schedule-table daily-schedule-mon">
         <tr>
           <td>Week 2</td>
           <td>Hands-on Workshop</td>
           <td>
             <ul>
-              <li>Understand Linux as a bioinformatics computing environment</li>
-              <li>Navigate directories and work with files from the command line</li>
-              <li>Understand local computing, WSL and HPC concepts</li>
-              <li>Organise sequencing data for reproducible analysis</li>
-              <li>Develop confidence working in a terminal environment</li>
+              <li>Navigate Linux using a terminal and Bash.</li>
+              <li>Inspect FASTQ files, interpret filenames and use file paths.</li>
+              <li>Organise input data, scripts and results in a project directory.</li>
+              <li>Recognise when a larger computer may be needed.</li>
             </ul>
           </td>
         </tr>
@@ -143,18 +141,17 @@
     </div>
 
     <div class="schedule-block">
-      <h2>Week 3: Software, Environments &amp; Reproducibility</h2>
+      <h2>Week 3: How do I set up and manage my bioinformatics software?</h2>
       <table class="schedule-table daily-schedule-std">
         <tr>
           <td>Week 3</td>
           <td>Hands-on Workshop</td>
           <td>
             <ul>
-              <li>Understand bioinformatics software installation and dependencies</li>
-              <li>Use Conda environments to manage software</li>
-              <li>Understand containers and portable computational environments</li>
-              <li>Recognise the role of PATH and executable programs</li>
-              <li>Document software and environment choices reproducibly</li>
+              <li>Install and manage software using Conda environments.</li>
+              <li>Understand executable programs, PATH and software dependencies.</li>
+              <li>Recognise how containers (Docker and Apptainer) support portability.</li>
+              <li>Record software versions and environment settings.</li>
             </ul>
           </td>
         </tr>
@@ -162,18 +159,17 @@
     </div>
 
     <div class="schedule-block">
-      <h2>Week 4: Sequencing Quality Control</h2>
+      <h2>Week 4: How do I check the quality of my sequencing data?</h2>
       <table class="schedule-table daily-schedule-wed">
         <tr>
           <td>Week 4</td>
           <td>Hands-on Workshop</td>
           <td>
             <ul>
-              <li>Interpret sequencing quality scores and FASTQ structure</li>
-              <li>Understand FastQC outputs</li>
-              <li>Recognise common sequencing data quality issues</li>
-              <li>Understand trimming and filtering decisions</li>
-              <li>Document quality-control steps reproducibly</li>
+              <li>Interpret Phred quality scores and FASTQ quality strings.</li>
+              <li>Recognise adapter contamination, low-quality bases and other read-quality issues.</li>
+              <li>Run FastQC on sequencing files using reproducible Bash commands or scripts.</li>
+              <li>Distinguish a FastQC warning from evidence that processing is necessary.</li>
             </ul>
           </td>
         </tr>
@@ -181,18 +177,17 @@
     </div>
 
     <div class="schedule-block">
-      <h2>Week 5: Bioinformatics Workflow Planning</h2>
+      <h2>Week 5: How do I run an analysis beyond my laptop?</h2>
       <table class="schedule-table daily-schedule-mon">
         <tr>
           <td>Week 5</td>
           <td>Workshop</td>
           <td>
             <ul>
-              <li>Understand the logic of a bioinformatics workflow</li>
-              <li>Map biological questions to appropriate analysis steps</li>
-              <li>Recognise pathways for genomics, microbiome and transcriptomics datasets</li>
-              <li>Plan file inputs, outputs and analysis checkpoints</li>
-              <li>Communicate analysis requirements with collaborators and bioinformaticians</li>
+              <li>Choose suitable resources for an analysis: laptop, Linux desktop, research cloud or HPC.</li>
+              <li>Understand login and compute nodes and connect to a remote computer using SSH.</li>
+              <li>Adapt a FastQC Bash script to run as a SLURM job.</li>
+              <li>Use a test run and resource-use information to adjust the job requirements.</li>
             </ul>
           </td>
         </tr>
@@ -200,18 +195,17 @@
     </div>
 
     <div class="schedule-block">
-      <h2>Week 6: Capstone Project &amp; Research Analysis Roadmap</h2>
+      <h2>Week 6: How do I independently perform a reproducible bioinformatics analysis?</h2>
       <table class="schedule-table daily-schedule-std">
         <tr>
           <td>Week 6</td>
-          <td>Capstone Workshop</td>
+          <td>Independent capstone</td>
           <td>
             <ul>
-              <li>Organise a real or example sequencing dataset and metadata</li>
-              <li>Assess data quality and interpret key outputs</li>
-              <li>Select an appropriate analysis strategy</li>
-              <li>Build a reproducible workflow plan</li>
-              <li>Develop a roadmap for subsequent domain-specific analysis</li>
+              <li>Choose one supplied paired-end teaching sample (C01 or T01) and assess both R1 and R2 using FastQC.</li>
+              <li>Decide from the reports whether adapter removal, trimming or filtering is justified; use fastp only if needed.</li>
+              <li>Reassess processed reads with FastQC, or retain the originals unchanged if processing is not justified.</li>
+              <li>Document the actual workflow in a concise Materials and Methods paragraph, with reports and commands or web-tool details.</li>
             </ul>
           </td>
         </tr>

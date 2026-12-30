@@ -925,3 +925,98 @@ section{
 /* Enrolment state switcher */
 .enrolment-state[hidden]{display:none!important}
 .enrolment-primary-action{display:inline-block;margin-top:.35rem}
+
+/* Six-week learning journey: a shareable desktop figure and a readable,
+   equivalent, responsive text timeline for small screens and assistive tech. */
+#learning-journey, #capstone, #enrol { scroll-margin-top: 140px; }
+
+.journey-section {
+  background: linear-gradient(180deg, #e9f5f5, #f7fafc);
+  border-bottom: 1px solid var(--line);
+}
+.journey-section h2 { font-size: clamp(1.8rem, 3vw, 2.55rem); letter-spacing: -.025em; }
+.journey-lead { margin: 0 0 1.5rem; }
+.journey-figure {
+  background: #fff;
+  border: 1px solid #bed6db;
+  border-radius: 22px;
+  padding: 12px;
+  margin: 0;
+  box-shadow: 0 12px 34px rgba(13,34,56,.09);
+}
+.journey-graphic { display: block; width: 100%; height: auto; border-radius: 13px; }
+.journey-steps {
+  /* Kept in the accessibility tree on large displays. */
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap;
+  border: 0;
+}
+.journey-caption {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .75rem 1.2rem; padding: 1rem .65rem .35rem; font-size: .94rem; color: var(--navy);
+}
+.journey-caption strong { flex: 1 1 28rem; }
+.journey-caption a { font-weight: 700; color: #075c58; text-decoration: underline; }
+.journey-actions { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-top: 1.5rem; }
+.journey-primary {
+  display: inline-block; padding: 11px 18px; border-radius: 10px; background: #0f766e;
+  color: #fff; font-weight: 750; line-height: 1.5;
+}
+.journey-primary:hover { background: #0c5d57; text-decoration: none; color: #fff; }
+.journey-link { font-weight: 750; color: #0a605b; text-decoration: underline; }
+.journey-primary:focus-visible, .journey-link:focus-visible, .journey-caption a:focus-visible {
+  outline: 3px solid #c49338; outline-offset: 4px;
+}
+.journey-module-final { border: 2px solid var(--teal); background: #edf8f5; }
+.capstone-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 1.5rem 0; }
+.capstone-flow > div {
+  background: #f0f7f7; border: 1px solid #c8e2df; border-top: 4px solid var(--teal);
+  border-radius: 14px; padding: 16px;
+}
+.capstone-flow strong { color: #0b605a; font-size: 1.05rem; }
+.capstone-flow p { margin: 6px 0 0; }
+.capstone-submission h3 { margin: 0 0 .75rem; }
+.capstone-submission ul { columns: 1; }
+.capstone-submission p { margin: .85rem 0 0; }
+.capstone-boundary { color: var(--muted); margin: .8rem 0 0; }
+
+@media (max-width: 900px) {
+  .journey-graphic { display: none; }
+  .journey-steps {
+    display: grid; list-style: none; gap: 24px; position: static; width: auto; height: auto;
+    padding: 0; margin: 0; overflow: visible; white-space: normal; clip: auto; clip-path: none;
+  }
+  .journey-step {
+    position: relative; padding: 17px 19px; border-radius: 12px; border: 1px solid #cedfe6;
+    background: #eef5fb; color: var(--navy);
+  }
+  .journey-step:nth-child(2n) { background: #e8f6f5; }
+  .journey-step:nth-child(3) { background: #f1f3fc; }
+  .journey-step:not(:last-child)::after {
+    content: "↓"; position: absolute; left: calc(50% - .5em); top: calc(100% - 1px);
+    color: #3e716d; font-size: 1.35rem; line-height: 24px; font-weight: 800;
+  }
+  .journey-week {
+    display: inline-block; padding: 3px 11px; border-radius: 999px; background: #256375; color: #fff;
+    font-size: .78rem; text-transform: uppercase; font-weight: 800; letter-spacing: .035em;
+  }
+  .journey-question { font-size: 1.12rem; margin: .55rem 0 .4rem; line-height: 1.35; font-weight: 800; }
+  .journey-keywords { font-size: .94rem; margin: 0; color: #486175; }
+  .journey-step.journey-step-final { background: #0c605c; color: #fff; border: 2px solid #e6bd73; }
+  .journey-step-final .journey-week { background: #e6bd73; color: var(--navy); }
+  .journey-step-final .journey-keywords { color: #e9faf4; }
+  .capstone-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .journey-figure { padding: 9px; border-radius: 16px; }
+  .journey-step { padding: 14px; }
+  .journey-caption { padding: .9rem .35rem .3rem; }
+  .capstone-flow { grid-template-columns: minmax(0,1fr); }
+  #learning-journey, #capstone, #enrol { scroll-margin-top: 190px; }
+  .hero-actions .button { white-space: normal; }
+}
+@media print {
+  .journey-graphic { display: block; }
+  .journey-steps { display: none; }
+  .journey-caption a, .journey-actions { display: none; }
+}
